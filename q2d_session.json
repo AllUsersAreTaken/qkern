@@ -1,0 +1,132 @@
+[
+  {
+    "id": "P1",
+    "note": "first guess, fast line, no kernel",
+    "spec": {
+      "f_q": 5.0e9, "alpha": -0.32e9, "levels_q": 4,
+      "f_r": 6.0e9, "levels_r": 2,
+      "g": 60e6, "kappa": 8e6,
+      "EJ": 3.1831e9, "EC": 4.7746e7,
+      "T1": 12e-6, "Tphi": 12e-6,
+      "T_qubit": 0.020, "T_res": 0.020,
+      "drive_amp": 10e6
+    }
+  },
+  {
+    "id": "P2",
+    "note": "raise the coupling to buy a bigger shift",
+    "spec": {
+      "f_q": 5.0e9, "alpha": -0.32e9, "levels_q": 4,
+      "f_r": 6.0e9, "levels_r": 2,
+      "g": 200e6, "kappa": 8e6,
+      "EJ": 3.1831e9, "EC": 4.7746e7,
+      "T1": 12e-6, "Tphi": 12e-6,
+      "T_qubit": 0.020, "T_res": 0.020,
+      "drive_amp": 10e6
+    }
+  },
+  {
+    "id": "P3",
+    "note": "keep the coupling, slow the line to 1 MHz",
+    "spec": {
+      "f_q": 5.0e9, "alpha": -0.32e9, "levels_q": 4,
+      "f_r": 6.0e9, "levels_r": 2,
+      "g": 60e6, "kappa": 1e6,
+      "EJ": 3.1831e9, "EC": 4.7746e7,
+      "T1": 12e-6, "Tphi": 12e-6,
+      "T_qubit": 0.020, "T_res": 0.020,
+      "drive_amp": 10e6
+    }
+  },
+  {
+    "id": "P4",
+    "note": "line at 2 MHz, coupling up to 70 MHz",
+    "spec": {
+      "f_q": 5.0e9, "alpha": -0.32e9, "levels_q": 4,
+      "f_r": 6.0e9, "levels_r": 2,
+      "g": 70e6, "kappa": 2e6,
+      "EJ": 3.1831e9, "EC": 4.7746e7,
+      "T1": 12e-6, "Tphi": 12e-6,
+      "T_qubit": 0.020, "T_res": 0.020,
+      "drive_amp": 10e6
+    }
+  },
+  {
+    "id": "P5",
+    "note": "push the line to 4 MHz, coupling to 100 MHz",
+    "spec": {
+      "f_q": 5.0e9, "alpha": -0.32e9, "levels_q": 4,
+      "f_r": 6.0e9, "levels_r": 2,
+      "g": 100e6, "kappa": 4e6,
+      "EJ": 3.1831e9, "EC": 4.7746e7,
+      "T1": 12e-6, "Tphi": 12e-6,
+      "T_qubit": 0.020, "T_res": 0.020,
+      "drive_amp": 10e6
+    }
+  },
+  {
+    "id": "P6",
+    "note": "4 MHz line, 1.5 GHz detuning, coupling 150 MHz",
+    "spec": {
+      "f_q": 5.0e9, "alpha": -0.32e9, "levels_q": 4,
+      "f_r": 6.5e9, "levels_r": 2,
+      "g": 150e6, "kappa": 4e6,
+      "EJ": 3.1831e9, "EC": 4.7746e7,
+      "T1": 12e-6, "Tphi": 12e-6,
+      "T_qubit": 0.020, "T_res": 0.020,
+      "drive_amp": 10e6
+    }
+  },
+  {
+    "id": "P7",
+    "note": "line at 0.8 MHz, coupling 66 MHz, 1.15 GHz detuning",
+    "spec": {
+      "f_q": 5.0e9, "alpha": -0.32e9, "levels_q": 4,
+      "f_r": 6.15e9, "levels_r": 2,
+      "g": 66e6, "kappa": 0.8e6,
+      "EJ": 3.1831e9, "EC": 4.7746e7,
+      "T1": 12e-6, "Tphi": 12e-6,
+      "T_qubit": 0.020, "T_res": 0.020,
+      "drive_amp": 10e6
+    }
+  },
+  {
+    "id": "P8",
+    "note": "line at 0.9 MHz, coupling 70 MHz, same detuning",
+    "spec": {
+      "f_q": 5.0e9, "alpha": -0.32e9, "levels_q": 4,
+      "f_r": 6.15e9, "levels_r": 2,
+      "g": 70e6, "kappa": 0.9e6,
+      "EJ": 3.1831e9, "EC": 4.7746e7,
+      "T1": 12e-6, "Tphi": 12e-6,
+      "T_qubit": 0.020, "T_res": 0.020,
+      "drive_amp": 10e6
+    }
+  },
+  {
+    "id": "P9",
+    "note": "line at 1.0 MHz, coupling 75 MHz, same detuning",
+    "spec": {
+      "f_q": 5.0e9, "alpha": -0.32e9, "levels_q": 4,
+      "f_r": 6.15e9, "levels_r": 2,
+      "g": 75e6, "kappa": 1.0e6,
+      "EJ": 3.1831e9, "EC": 4.7746e7,
+      "T1": 12e-6, "Tphi": 12e-6,
+      "T_qubit": 0.020, "T_res": 0.020,
+      "drive_amp": 10e6
+    }
+  },
+  {
+    "id": "P10",
+    "note": "line at 0.8 MHz, coupling 64 MHz, back to the 1 GHz detuning",
+    "spec": {
+      "f_q": 5.0e9, "alpha": -0.32e9, "levels_q": 4,
+      "f_r": 6.0e9, "levels_r": 2,
+      "g": 64e6, "kappa": 0.8e6,
+      "EJ": 3.1831e9, "EC": 4.7746e7,
+      "T1": 12e-6, "Tphi": 12e-6,
+      "T_qubit": 0.020, "T_res": 0.020,
+      "drive_amp": 10e6
+    }
+  }
+]

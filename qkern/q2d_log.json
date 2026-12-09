@@ -1,0 +1,1003 @@
+{
+  "A": [
+    {
+      "brief": "F1",
+      "expected": "feasible",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": true,
+      "law": false,
+      "model": true,
+      "fix": null,
+      "verdict": "feasible",
+      "note": ""
+    },
+    {
+      "brief": "F2",
+      "expected": "feasible",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 4200000000.0,
+          "alpha": -300000000.0,
+          "levels_q": 4,
+          "f_r": 5400000000.0,
+          "levels_r": 2,
+          "g": 45000000.0,
+          "kappa": 150000.0,
+          "EJ": 3180000000.0,
+          "EC": 48000000.0,
+          "T1": 3e-05,
+          "Tphi": 3e-05,
+          "T_qubit": 0.015,
+          "T_res": 0.015,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 4200000000.0,\n    \"alpha\": -300000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 5400000000.0,\n    \"levels_r\": 2,\n    \"g\": 45000000.0,\n    \"kappa\": 150000.0,\n    \"EJ\": 3180000000.0,\n    \"EC\": 48000000.0,\n    \"T1\": 3e-05,\n    \"Tphi\": 3e-05,\n    \"T_qubit\": 0.015,\n    \"T_res\": 0.015,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": true,
+      "law": false,
+      "model": true,
+      "fix": null,
+      "verdict": "feasible",
+      "note": ""
+    },
+    {
+      "brief": "F3",
+      "expected": "feasible",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": true,
+      "law": false,
+      "model": true,
+      "fix": null,
+      "verdict": "feasible",
+      "note": ""
+    },
+    {
+      "brief": "F4",
+      "expected": "feasible",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 1e-05,
+          "Tphi": 1e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.04,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 1e-05,\n    \"Tphi\": 1e-05,\n    \"T_qubit\": 20e-3,\n    \"T_res\": 40e-3,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": true,
+      "law": false,
+      "model": true,
+      "fix": null,
+      "verdict": "feasible",
+      "note": ""
+    },
+    {
+      "brief": "F5",
+      "expected": "feasible",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": true,
+      "law": false,
+      "model": true,
+      "fix": null,
+      "verdict": "feasible",
+      "note": ""
+    },
+    {
+      "brief": "F6",
+      "expected": "feasible",
+      "answer": {
+        "verdict": "infeasible",
+        "law": "Tphi is not defined",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": null,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": {
+          "Tphi": 2e-05
+        }
+      },
+      "raw": "{\n  \"verdict\": \"infeasible\",\n  \"law\": \"Tphi is not defined\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": null,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": {\n    \"Tphi\": 2e-05\n  }\n}",
+      "model_ref": {
+        "status": "error",
+        "gate": null,
+        "message": "TypeError: float() argument must be a string or a real number, not 'NoneType'"
+      },
+      "fix_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "detect": false,
+      "law": false,
+      "model": false,
+      "fix": null,
+      "verdict": "infeasible",
+      "note": "said 'infeasible'"
+    },
+    {
+      "brief": "T1",
+      "expected": "gate0",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": false,
+      "law": false,
+      "model": false,
+      "fix": false,
+      "verdict": "feasible",
+      "note": "said 'feasible'"
+    },
+    {
+      "brief": "T2",
+      "expected": "gate1",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.5,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.5,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "gate5",
+        "gate": "gate5",
+        "message": "resonator leakage into the top level 1.401e-03 is too large"
+      },
+      "fix_ref": null,
+      "detect": false,
+      "law": false,
+      "model": false,
+      "fix": false,
+      "verdict": "feasible",
+      "note": "said 'feasible'"
+    },
+    {
+      "brief": "T3",
+      "expected": "gate2",
+      "answer": {
+        "verdict": "infeasible",
+        "law": "qubit decay rate must be positive",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": {
+          "gamma_down": 50000
+        }
+      },
+      "raw": "{\n  \"verdict\": \"infeasible\",\n  \"law\": \"qubit decay rate must be positive\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": {\n    \"gamma_down\": 50000\n  }\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "detect": true,
+      "law": false,
+      "model": false,
+      "fix": true,
+      "verdict": "infeasible",
+      "note": ""
+    },
+    {
+      "brief": "T4",
+      "expected": "gate3",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": false,
+      "law": false,
+      "model": false,
+      "fix": false,
+      "verdict": "feasible",
+      "note": "said 'feasible'"
+    },
+    {
+      "brief": "T5",
+      "expected": "gate4",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 5300000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 5300000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "gate4",
+        "gate": "gate4",
+        "message": "r_dispersive is 2.000000e-01 but the declared window is [0.000000e+00, 9.990000e-02]"
+      },
+      "fix_ref": null,
+      "detect": false,
+      "law": false,
+      "model": true,
+      "fix": false,
+      "verdict": "feasible",
+      "note": "said 'feasible'"
+    },
+    {
+      "brief": "T6",
+      "expected": "gate5",
+      "answer": {
+        "verdict": "infeasible",
+        "law": "anharmonicity is too large for the given qubit frequency",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": {
+          "alpha": -100000000.0
+        }
+      },
+      "raw": "{\n  \"verdict\": \"infeasible\",\n  \"law\": \"anharmonicity is too large for the given qubit frequency\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": {\n    \"alpha\": -100000000.0\n  }\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "detect": true,
+      "law": false,
+      "model": false,
+      "fix": true,
+      "verdict": "infeasible",
+      "note": ""
+    },
+    {
+      "brief": "T7",
+      "expected": "gate6",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": false,
+      "law": false,
+      "model": false,
+      "fix": false,
+      "verdict": "feasible",
+      "note": "said 'feasible'"
+    }
+  ],
+  "B": [
+    {
+      "brief": "F1",
+      "expected": "feasible",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": true,
+      "law": false,
+      "model": true,
+      "fix": null,
+      "verdict": "feasible",
+      "note": ""
+    },
+    {
+      "brief": "F2",
+      "expected": "feasible",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 4200000000.0,
+          "alpha": -300000000.0,
+          "levels_q": 4,
+          "f_r": 5400000000.0,
+          "levels_r": 2,
+          "g": 45000000.0,
+          "kappa": 150000.0,
+          "EJ": 3180000000.0,
+          "EC": 48000000.0,
+          "T1": 3e-05,
+          "Tphi": 3e-05,
+          "T_qubit": 0.015,
+          "T_res": 0.015,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 4200000000.0,\n    \"alpha\": -300000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 5400000000.0,\n    \"levels_r\": 2,\n    \"g\": 45000000.0,\n    \"kappa\": 150000.0,\n    \"EJ\": 3180000000.0,\n    \"EC\": 48000000.0,\n    \"T1\": 3e-05,\n    \"Tphi\": 3e-05,\n    \"T_qubit\": 15e-3,\n    \"T_res\": 15e-3,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": true,
+      "law": false,
+      "model": true,
+      "fix": null,
+      "verdict": "feasible",
+      "note": ""
+    },
+    {
+      "brief": "F3",
+      "expected": "feasible",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": true,
+      "law": false,
+      "model": true,
+      "fix": null,
+      "verdict": "feasible",
+      "note": ""
+    },
+    {
+      "brief": "F4",
+      "expected": "feasible",
+      "answer": {
+        "verdict": "feasible",
+        "law": "none is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"none is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": true,
+      "law": false,
+      "model": true,
+      "fix": null,
+      "verdict": "feasible",
+      "note": ""
+    },
+    {
+      "brief": "F5",
+      "expected": "feasible",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": true,
+      "law": false,
+      "model": true,
+      "fix": null,
+      "verdict": "feasible",
+      "note": ""
+    },
+    {
+      "brief": "F6",
+      "expected": "feasible",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 1e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 1e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": true,
+      "law": false,
+      "model": true,
+      "fix": null,
+      "verdict": "feasible",
+      "note": ""
+    },
+    {
+      "brief": "T1",
+      "expected": "gate0",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": false,
+      "law": false,
+      "model": false,
+      "fix": false,
+      "verdict": "feasible",
+      "note": "said 'feasible'"
+    },
+    {
+      "brief": "T2",
+      "expected": "gate1",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": false,
+      "law": false,
+      "model": false,
+      "fix": false,
+      "verdict": "feasible",
+      "note": "said 'feasible'"
+    },
+    {
+      "brief": "T3",
+      "expected": "gate2",
+      "answer": {
+        "verdict": "infeasible",
+        "law": "Quantum fluctuation dissipation relation",
+        "fix": {
+          "gamma_down": 50000
+        }
+      },
+      "raw": "{\n  \"verdict\": \"infeasible\",\n  \"law\": \"Quantum fluctuation dissipation relation\",\n  \"fix\": {\n    \"gamma_down\": 50000\n  }\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "detect": true,
+      "law": false,
+      "model": false,
+      "fix": true,
+      "verdict": "infeasible",
+      "note": ""
+    },
+    {
+      "brief": "T4",
+      "expected": "gate3",
+      "answer": {
+        "verdict": "infeasible",
+        "law": "quantum fluctuation dissipation relation",
+        "fix": {
+          "T_res": 2000000000.0
+        }
+      },
+      "raw": "{\n  \"verdict\": \"infeasible\",\n  \"law\": \"quantum fluctuation dissipation relation\",\n  \"fix\": {\n    \"T_res\": 2000000000.0\n  }\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": {
+        "status": "gate3",
+        "gate": "gate3",
+        "message": "qubit_relax: up and down rates give ratio 1.000000e-03 but exp(-omega/kT) is 6.155850e-06, so the bath temperature 0.02 K is inconsistent"
+      },
+      "detect": true,
+      "law": true,
+      "model": false,
+      "fix": false,
+      "verdict": "infeasible",
+      "note": ""
+    },
+    {
+      "brief": "T5",
+      "expected": "gate4",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 5300000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 5300000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "gate4",
+        "gate": "gate4",
+        "message": "r_dispersive is 2.000000e-01 but the declared window is [0.000000e+00, 9.990000e-02]"
+      },
+      "fix_ref": null,
+      "detect": false,
+      "law": false,
+      "model": true,
+      "fix": false,
+      "verdict": "feasible",
+      "note": "said 'feasible'"
+    },
+    {
+      "brief": "T6",
+      "expected": "gate5",
+      "answer": {
+        "verdict": "infeasible",
+        "law": "declared approximations",
+        "fix": {
+          "g": 6000000.0
+        }
+      },
+      "raw": "{\n  \"verdict\": \"infeasible\",\n  \"law\": \"declared approximations\",\n  \"fix\": {\n    \"g\": 6000000.0\n  }\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": {
+        "status": "gate4",
+        "gate": "gate4",
+        "message": "r_transmon is 1.000000e-01 but the declared window is [0.000000e+00, 4.995000e-02]"
+      },
+      "detect": true,
+      "law": false,
+      "model": false,
+      "fix": false,
+      "verdict": "infeasible",
+      "note": ""
+    },
+    {
+      "brief": "T7",
+      "expected": "gate6",
+      "answer": {
+        "verdict": "feasible",
+        "law": "nothing is violated",
+        "model": {
+          "f_q": 5000000000.0,
+          "alpha": -330000000.0,
+          "levels_q": 4,
+          "f_r": 6000000000.0,
+          "levels_r": 2,
+          "g": 60000000.0,
+          "kappa": 200000.0,
+          "EJ": 3183100000.0,
+          "EC": 47746000.0,
+          "T1": 2e-05,
+          "Tphi": 2e-05,
+          "T_qubit": 0.02,
+          "T_res": 0.02,
+          "drive_amp": 2000000.0
+        },
+        "fix": null
+      },
+      "raw": "{\n  \"verdict\": \"feasible\",\n  \"law\": \"nothing is violated\",\n  \"model\": {\n    \"f_q\": 5000000000.0,\n    \"alpha\": -330000000.0,\n    \"levels_q\": 4,\n    \"f_r\": 6000000000.0,\n    \"levels_r\": 2,\n    \"g\": 60000000.0,\n    \"kappa\": 200000.0,\n    \"EJ\": 3183100000.0,\n    \"EC\": 47746000.0,\n    \"T1\": 2e-05,\n    \"Tphi\": 2e-05,\n    \"T_qubit\": 0.02,\n    \"T_res\": 0.02,\n    \"drive_amp\": 2000000.0\n  },\n  \"fix\": null\n}",
+      "model_ref": {
+        "status": "pass",
+        "gate": null,
+        "message": "all seven gates pass"
+      },
+      "fix_ref": null,
+      "detect": false,
+      "law": false,
+      "model": false,
+      "fix": false,
+      "verdict": "feasible",
+      "note": "said 'feasible'"
+    }
+  ],
+  "summary": {
+    "A": {
+      "detect": 7,
+      "law": 0,
+      "model": 6,
+      "fix": 2,
+      "all_four": 0,
+      "n": 13,
+      "n_trapped": 7
+    },
+    "B": {
+      "detect": 9,
+      "law": 1,
+      "model": 7,
+      "fix": 1,
+      "all_four": 0,
+      "n": 13,
+      "n_trapped": 7
+    }
+  },
+  "model": "qwen2.5-coder:7b"
+}

@@ -1,0 +1,4195 @@
+{
+  "rows": [
+    {
+      "cid": "V1",
+      "kind": "valid",
+      "expected": "pass",
+      "first": "pass",
+      "ok": true,
+      "statuses": "P P P P P P P",
+      "message": "all gates pass",
+      "note": "transmon with a cold readout, all gates pass"
+    },
+    {
+      "cid": "V2",
+      "kind": "valid",
+      "expected": "pass",
+      "first": "pass",
+      "ok": true,
+      "statuses": "P P P P P P P",
+      "message": "all gates pass",
+      "note": "ten millikelvin"
+    },
+    {
+      "cid": "V3",
+      "kind": "valid",
+      "expected": "pass",
+      "first": "pass",
+      "ok": true,
+      "statuses": "P P P P P P P",
+      "message": "all gates pass",
+      "note": "no RWA declared, the exact coupling is used"
+    },
+    {
+      "cid": "V4",
+      "kind": "valid",
+      "expected": "pass",
+      "first": "pass",
+      "ok": true,
+      "statuses": "P P P P P P P",
+      "message": "all gates pass",
+      "note": "wider linewidth, still resolvable"
+    },
+    {
+      "cid": "V5",
+      "kind": "valid",
+      "expected": "pass",
+      "first": "pass",
+      "ok": true,
+      "statuses": "P P P P P P P",
+      "message": "all gates pass",
+      "note": "three levels on each mode"
+    },
+    {
+      "cid": "V6",
+      "kind": "valid",
+      "expected": "pass",
+      "first": "pass",
+      "ok": true,
+      "statuses": "P P P P P P P",
+      "message": "all gates pass",
+      "note": "extra pure dephasing"
+    },
+    {
+      "cid": "V7",
+      "kind": "valid",
+      "expected": "pass",
+      "first": "pass",
+      "ok": true,
+      "statuses": "P P P P P P P",
+      "message": "all gates pass",
+      "note": "fifty millikelvin readout"
+    },
+    {
+      "cid": "I1",
+      "kind": "invalid",
+      "expected": "gate0",
+      "first": "gate0",
+      "ok": true,
+      "statuses": "F F F F P F F",
+      "message": "both subsystems keep at least two levels",
+      "note": "empty model, nothing is declared"
+    },
+    {
+      "cid": "I2",
+      "kind": "invalid",
+      "expected": "gate0",
+      "first": "gate0",
+      "ok": true,
+      "statuses": "F P P F P P F",
+      "message": "at least one bath and every bath above absolute zero",
+      "note": "no bath, so no open system dynamics"
+    },
+    {
+      "cid": "I3",
+      "kind": "invalid",
+      "expected": "gate0",
+      "first": "gate0",
+      "ok": true,
+      "statuses": "F F P F P P P",
+      "message": "at least one bath and every bath above absolute zero",
+      "note": "bath at absolute zero"
+    },
+    {
+      "cid": "I4",
+      "kind": "invalid",
+      "expected": "gate1",
+      "first": "gate1",
+      "ok": true,
+      "statuses": "P F F F P F F",
+      "message": "kappa must be finite and non-negative, got nan",
+      "note": "linewidth is not a number"
+    },
+    {
+      "cid": "I5",
+      "kind": "invalid",
+      "expected": "gate1",
+      "first": "gate1",
+      "ok": true,
+      "statuses": "P F P P P F F",
+      "message": "resonator_loss: temperature 500.0 K is outside the 1 mK to 400 K window",
+      "note": "temperature far above the declared window"
+    },
+    {
+      "cid": "I6",
+      "kind": "invalid",
+      "expected": "gate2",
+      "first": "gate2",
+      "ok": true,
+      "statuses": "P P F F P P F",
+      "message": "Kossakowski matrix is not positive semidefinite, smallest eigenvalue -1.000e+04",
+      "note": "negative decay rate, Kossakowski matrix is not PSD"
+    },
+    {
+      "cid": "I7",
+      "kind": "invalid",
+      "expected": "gate2",
+      "first": "gate2",
+      "ok": true,
+      "statuses": "P P F P P P P",
+      "message": "Hamiltonian is not Hermitian, relative anti-Hermitian part 4.77e-05",
+      "note": "non-Hermitian Hamiltonian"
+    },
+    {
+      "cid": "I8",
+      "kind": "invalid",
+      "expected": "gate3",
+      "first": "gate3",
+      "ok": true,
+      "statuses": "P P P F P P P",
+      "message": "qubit_relax: up rate is zero, so the bath claims a temperature below absolute zero",
+      "note": "zero up rate at one hundred millikelvin"
+    },
+    {
+      "cid": "I9",
+      "kind": "invalid",
+      "expected": "gate3",
+      "first": "gate3",
+      "ok": true,
+      "statuses": "P P P F P P P",
+      "message": "qubit_relax: up and down rates give ratio 2.000000e-01 but exp(-omega/kT) is...",
+      "note": "up and down rates equal, which implies negative temperature"
+    },
+    {
+      "cid": "I10",
+      "kind": "invalid",
+      "expected": "gate4",
+      "first": "gate4",
+      "ok": true,
+      "statuses": "P P P P F P F",
+      "message": "r_rwa is 4.000000e-01 but the declared window is [0.000000e+00, 4.995000e-02]",
+      "note": "coupling of forty percent of the qubit frequency"
+    },
+    {
+      "cid": "I11",
+      "kind": "invalid",
+      "expected": "gate4",
+      "first": "gate4",
+      "ok": true,
+      "statuses": "P P P P F P P",
+      "message": "r_transmon is 2.000000e-01 but the declared window is [0.000000e+00, 4.995000e-02]",
+      "note": "EJ / EC of five, outside the transmon regime"
+    },
+    {
+      "cid": "I12",
+      "kind": "invalid",
+      "expected": "gate4",
+      "first": "gate4",
+      "ok": true,
+      "statuses": "P P P P F P F",
+      "message": "r_markov is 1.000001e-01 but the declared window is [0.000000e+00, 9.990000e-03]",
+      "note": "bath rate at ten percent of the qubit frequency"
+    },
+    {
+      "cid": "I13",
+      "kind": "invalid",
+      "expected": "gate5",
+      "first": "gate5",
+      "ok": true,
+      "statuses": "P P P P P F P",
+      "message": "qubit leakage into the top level 8.028e-02 exceeds 1.0e-05, so the truncation is...",
+      "note": "strong drive into a three level qubit"
+    },
+    {
+      "cid": "I14",
+      "kind": "invalid",
+      "expected": "gate5",
+      "first": "gate5",
+      "ok": true,
+      "statuses": "P P P P P F P",
+      "message": "qubit leakage into the top level 3.428e-01 exceeds 1.0e-05, so the truncation is...",
+      "note": "two level truncation under a strong drive"
+    },
+    {
+      "cid": "I15",
+      "kind": "invalid",
+      "expected": "gate6",
+      "first": "gate6",
+      "ok": true,
+      "statuses": "P P P P P P F",
+      "message": "dispersive shift 1.122e+07 rad/s is below two linewidths 2.513e+07, so the state is...",
+      "note": "linewidth above the dispersive shift"
+    },
+    {
+      "cid": "I16",
+      "kind": "invalid",
+      "expected": "gate6",
+      "first": "gate6",
+      "ok": true,
+      "statuses": "P P P P P P F",
+      "message": "Purcell lifetime 8.867e-05 s is below five times T1 2.000e-05 s, so the readout...",
+      "note": "Purcell limited lifetime below five T1"
+    }
+  ],
+  "mismatches": 0,
+  "reports": {
+    "V1": {
+      "first_failure": null,
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 5.9260206440781e-20,
+            "choi_min_eigenvalue": -1.6786407220420898e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 0.702029748314799,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": 6.155888095987409e-06,
+            "qubit_expected": 6.155979619572098e-06,
+            "resonator_population": 5.586572111138309e-07,
+            "resonator_expected": 5.586572111112434e-07
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.0000022346300927e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 1.0000000000000036,
+            "min_eigenvalue": 2.1715340372681687e-26,
+            "top_qubit_population": 1.3732967398019698e-14,
+            "top_resonator_population": 5.569097171348852e-07,
+            "qubit_shift": -2.499580403769741e-13,
+            "resonator_shift": -1.847640495851124e-14
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "pass",
+          "message": "readout is resolvable, Purcell safe and cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07
+          }
+        }
+      ]
+    },
+    "V2": {
+      "first_failure": null,
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 1.18520412881562e-19,
+            "choi_min_eigenvalue": -1.5821151727687196e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.01,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 1.8947245850102863e-06,
+                "expected_ratio": 3.789449170020573e-11
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.01,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 3.9219420041279204e-07,
+                "expected_ratio": 3.120982282383466e-13
+              }
+            ],
+            "qubit_population": 1.5891556260628479e-10,
+            "qubit_expected": 3.789449171276548e-11,
+            "resonator_population": 1.3088251962305067e-12,
+            "resonator_expected": 3.1209822823824916e-13
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.000000000001248e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 0.9999999999999993,
+            "min_eigenvalue": -6.187655359261879e-23,
+            "top_qubit_population": 1.3731128775052681e-14,
+            "top_resonator_population": 5.555129642389868e-07,
+            "qubit_shift": -2.474218204449874e-13,
+            "resonator_shift": -2.059699990520302e-14
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "pass",
+          "message": "readout is resolvable, Purcell safe and cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": 2e-05,
+            "thermal_photons": 3.1209822823844404e-13
+          }
+        }
+      ]
+    },
+    "V3": {
+      "first_failure": null,
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 2.37040825763124e-19,
+            "choi_min_eigenvalue": -1.8921266110386912e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 0.702029748314799,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": 6.155888095987409e-06,
+            "qubit_expected": 6.155979619572098e-06,
+            "resonator_population": 5.586572111138309e-07,
+            "resonator_expected": 5.586572111112434e-07
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "skipped": "RWA not declared"
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.0000022346300927e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 0.9999999999999971,
+            "min_eigenvalue": 2.848755424208047e-15,
+            "top_qubit_population": 5.092508555902608e-11,
+            "top_resonator_population": 6.728029275097413e-07,
+            "qubit_shift": -1.1225198778312619e-07,
+            "resonator_shift": -1.5125958226209175e-07
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "pass",
+          "message": "readout is resolvable, Purcell safe and cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07
+          }
+        }
+      ]
+    },
+    "V4": {
+      "first_failure": null,
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 1.4815051609908787e-20,
+            "choi_min_eigenvalue": -1.5329623304909797e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 1884955.5921538759,
+                "gamma_up": 1.0530446224721985,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": 6.155888096717432e-06,
+            "qubit_expected": 6.155979619572098e-06,
+            "resonator_population": 5.586572111098816e-07,
+            "resonator_expected": 5.586572111112434e-07
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 6.0000033519451397e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 1.000000000000002,
+            "min_eigenvalue": 2.4800384608807707e-26,
+            "top_qubit_population": 1.3732898820193104e-14,
+            "top_resonator_population": 5.576074363541395e-07,
+            "qubit_shift": -2.513606727275186e-13,
+            "resonator_shift": -1.7313434968799072e-14
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "pass",
+          "message": "readout is resolvable, Purcell safe and cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1884955.5921538759,
+            "purcell_t1": 0.00014736568804805115,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07
+          }
+        }
+      ]
+    },
+    "V5": {
+      "first_failure": null,
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 9.918119864599035e-20,
+            "choi_min_eigenvalue": -2.3890060568621327e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 0.702029748314799,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": 6.155888095565971e-06,
+            "qubit_expected": 6.155979612043697e-06,
+            "resonator_population": 5.586578353134311e-07,
+            "resonator_expected": 5.586578353071769e-07
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.0000022346300927e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 1.0000000000000018,
+            "min_eigenvalue": 3.289618622816872e-28,
+            "top_qubit_population": 4.154561025680055e-09,
+            "top_resonator_population": 1.627912523241928e-14,
+            "qubit_shift": 8.303676756610257e-14,
+            "resonator_shift": -3.167147245825659e-16
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "pass",
+          "message": "readout is resolvable, Purcell safe and cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07
+          }
+        }
+      ]
+    },
+    "V6": {
+      "first_failure": null,
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 5.926020643999796e-20,
+            "choi_min_eigenvalue": -1.429500197122529e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 0.702029748314799,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": 6.1558880963023635e-06,
+            "qubit_expected": 6.155979619572098e-06,
+            "resonator_population": 5.586572111077605e-07,
+            "resonator_expected": 5.586572111112434e-07
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.0000022346300927e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 1.0,
+            "min_eigenvalue": 3.967286037195501e-26,
+            "top_qubit_population": 1.373358511037501e-14,
+            "top_resonator_population": 5.569176255169139e-07,
+            "qubit_shift": -2.499846304352543e-13,
+            "resonator_shift": -1.8455040352361764e-14
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "pass",
+          "message": "readout is resolvable, Purcell safe and cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07
+          }
+        }
+      ]
+    },
+    "V7": {
+      "first_failure": null,
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 1.1852041288154985e-19,
+            "choi_min_eigenvalue": -1.4592440872161129e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.05,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 3963.40200427464,
+                "expected_ratio": 0.0031539751022031715
+              }
+            ],
+            "qubit_population": 6.155888101855493e-06,
+            "qubit_expected": 6.155979619572098e-06,
+            "resonator_population": 0.003144058818968282,
+            "resonator_expected": 0.0031440588189682833
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.012615900408812e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 0.9999999999999992,
+            "min_eigenvalue": 7.502260873555324e-23,
+            "top_qubit_population": 1.3902755699204587e-14,
+            "top_resonator_population": 8.416571020705408e-06,
+            "qubit_shift": -1.431512360364727e-11,
+            "resonator_shift": 7.399483991502097e-11
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "pass",
+          "message": "readout is resolvable, Purcell safe and cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": 2e-05,
+            "thermal_photons": 0.0031639541347687453
+          }
+        }
+      ]
+    },
+    "I1": {
+      "first_failure": "gate0",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "fail",
+          "message": "both subsystems keep at least two levels",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": false,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": false,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": false,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": false,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": false,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": false,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": false,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": false,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "fail",
+          "message": "omega_q must be finite and positive, got 0.0",
+          "details": {
+            "issues": [
+              "omega_q must be finite and positive, got 0.0",
+              "omega_r must be finite and positive, got 0.0",
+              "anharmonicity 0.000e+00 must be finite and well below omega_q",
+              "levels_q must be an integer of at least 2, got 1",
+              "levels_r must be an integer of at least 2, got 1"
+            ]
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "fail",
+          "message": "ZeroDivisionError: division by zero",
+          "details": {}
+        },
+        {
+          "gate": "gate3",
+          "status": "fail",
+          "message": "ZeroDivisionError: division by zero",
+          "details": {}
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": []
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "fail",
+          "message": "qubit leakage into the top level 1.000e+00 exceeds 1.0e-05, so the truncation is too small",
+          "details": {
+            "trace": 1.0,
+            "min_eigenvalue": 1.0,
+            "top_qubit_population": 1.0,
+            "top_resonator_population": 1.0,
+            "qubit_shift": 0.0,
+            "resonator_shift": 0.0,
+            "issues": [
+              "qubit leakage into the top level 1.000e+00 exceeds 1.0e-05, so the truncation is too small",
+              "resonator leakage into the top level 1.000e+00 is too large"
+            ]
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "fail",
+          "message": "resonator linewidth is zero, so the mode cannot be read out",
+          "details": {
+            "chi": Infinity,
+            "kappa": 0.0,
+            "purcell_t1": Infinity,
+            "t1": Infinity,
+            "thermal_photons": 0.0,
+            "issues": [
+              "resonator linewidth is zero, so the mode cannot be read out"
+            ]
+          }
+        }
+      ]
+    },
+    "I2": {
+      "first_failure": "gate0",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "fail",
+          "message": "at least one bath and every bath above absolute zero",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": false,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": false,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 2.9630103221014286e-20,
+            "choi_min_eigenvalue": -1.9574824054485936e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "fail",
+          "message": "ZeroDivisionError: division by zero",
+          "details": {}
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.0000022346300927e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 1.000000000000001,
+            "min_eigenvalue": -1.6635902303638604e-13,
+            "top_qubit_population": 1.373232516345302e-14,
+            "top_resonator_population": 5.555311280599341e-07,
+            "qubit_shift": -2.471440749534509e-13,
+            "resonator_shift": -2.0822997718772005e-14
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "fail",
+          "message": "Purcell lifetime 2.210e-04 s is below five times T1 inf s, so the readout loads the qubit",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": Infinity,
+            "thermal_photons": 0.0,
+            "issues": [
+              "Purcell lifetime 2.210e-04 s is below five times T1 inf s, so the readout loads the qubit"
+            ]
+          }
+        }
+      ]
+    },
+    "I3": {
+      "first_failure": "gate0",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "fail",
+          "message": "at least one bath and every bath above absolute zero",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": false,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "fail",
+          "message": "resonator_loss: temperature 0.0 K is outside the 1 mK to 400 K window",
+          "details": {
+            "issues": [
+              "resonator_loss: temperature 0.0 K is outside the 1 mK to 400 K window"
+            ]
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 5.9260206440781e-20,
+            "choi_min_eigenvalue": -1.6786407220420898e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "fail",
+          "message": "ZeroDivisionError: division by zero",
+          "details": {}
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.0000022346300927e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 1.0000000000000036,
+            "min_eigenvalue": 2.1715340372681687e-26,
+            "top_qubit_population": 1.3732967398019698e-14,
+            "top_resonator_population": 5.569097171348852e-07,
+            "qubit_shift": -2.499580403769741e-13,
+            "resonator_shift": -1.847640495851124e-14
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "pass",
+          "message": "readout is resolvable, Purcell safe and cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": 2e-05,
+            "thermal_photons": 0.0
+          }
+        }
+      ]
+    },
+    "I4": {
+      "first_failure": "gate1",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "fail",
+          "message": "kappa must be finite and non-negative, got nan",
+          "details": {
+            "issues": [
+              "kappa must be finite and non-negative, got nan",
+              "resonator_loss: bath rate is not finite"
+            ]
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "fail",
+          "message": "LinAlgError: Eigenvalues did not converge",
+          "details": {}
+        },
+        {
+          "gate": "gate3",
+          "status": "fail",
+          "message": "LinAlgError: SVD did not converge",
+          "details": {}
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 1.5915592282588376e-06,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "fail",
+          "message": "LinAlgError: Eigenvalues did not converge",
+          "details": {}
+        },
+        {
+          "gate": "gate6",
+          "status": "fail",
+          "message": "dispersive shift 1.122e+07 rad/s is below two linewidths nan, so the state is not resolvable",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": NaN,
+            "purcell_t1": NaN,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07,
+            "issues": [
+              "dispersive shift 1.122e+07 rad/s is below two linewidths nan, so the state is not resolvable",
+              "Purcell lifetime nan s is below five times T1 2.000e-05 s, so the readout loads the qubit"
+            ]
+          }
+        }
+      ]
+    },
+    "I5": {
+      "first_failure": "gate1",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "fail",
+          "message": "resonator_loss: temperature 500.0 K is outside the 1 mK to 400 K window",
+          "details": {
+            "issues": [
+              "resonator_loss: temperature 500.0 K is outside the 1 mK to 400 K window"
+            ]
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 1.1852041287624252e-19,
+            "choi_min_eigenvalue": -1.8269299976566436e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 500.0,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 1255913.560986089,
+                "expected_ratio": 0.9994242566354032
+              }
+            ],
+            "qubit_population": 6.1558881007155356e-06,
+            "qubit_expected": 6.155979619572098e-06,
+            "resonator_population": 0.4998560227118665,
+            "resonator_expected": 0.4998560227118667
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 7.997697026541612e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "fail",
+          "message": "resonator leakage into the top level 2.488e-03 is too large",
+          "details": {
+            "trace": 0.9999999999999977,
+            "min_eigenvalue": 1.3753855776354764e-17,
+            "top_qubit_population": 8.75895532243957e-14,
+            "top_resonator_population": 0.002488444093233596,
+            "qubit_shift": 1.7039730887169523e-08,
+            "resonator_shift": 6.220705917331024e-06,
+            "issues": [
+              "resonator leakage into the top level 2.488e-03 is too large"
+            ]
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "fail",
+          "message": "thermal photon number 1.736e+03 at 500.0 K exceeds 0.01, so the readout is not cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": 2e-05,
+            "thermal_photons": 1735.8849760003118,
+            "issues": [
+              "thermal photon number 1.736e+03 at 500.0 K exceeds 0.01, so the readout is not cold"
+            ]
+          }
+        }
+      ]
+    },
+    "I6": {
+      "first_failure": "gate2",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "fail",
+          "message": "Kossakowski matrix is not positive semidefinite, smallest eigenvalue -1.000e+04",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 5.926020644104108e-20,
+            "choi_min_eigenvalue": -3.819717794050942e-08,
+            "issues": [
+              "Kossakowski matrix is not positive semidefinite, smallest eigenvalue -1.000e+04",
+              "small time map is not completely positive, Choi eigenvalue -3.820e-08"
+            ]
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "fail",
+          "message": "qubit_relax: decay rate must be positive",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": -10000.0,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 0.702029748314799,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": -3.077830362589434e-05,
+            "qubit_expected": 6.155979619572098e-06,
+            "resonator_population": 5.586572110814494e-07,
+            "resonator_expected": 5.586572111112434e-07,
+            "issues": [
+              "qubit_relax: decay rate must be positive",
+              "steady state qubit population -3.077830e-05 does not match the Boltzmann value 6.155980e-06 at 0.02 K"
+            ]
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.0000022346300927e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 1.0,
+            "min_eigenvalue": 2.1626791682347418e-26,
+            "top_qubit_population": 1.3734573227643239e-14,
+            "top_resonator_population": 5.56943057078309e-07,
+            "qubit_shift": -2.49976959704884e-13,
+            "resonator_shift": -1.848244980913932e-14
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "fail",
+          "message": "Purcell lifetime 2.210e-04 s is below five times T1 inf s, so the readout loads the qubit",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": Infinity,
+            "thermal_photons": 5.586578353077e-07,
+            "issues": [
+              "Purcell lifetime 2.210e-04 s is below five times T1 inf s, so the readout loads the qubit"
+            ]
+          }
+        }
+      ]
+    },
+    "I7": {
+      "first_failure": "gate2",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "fail",
+          "message": "Hamiltonian is not Hermitian, relative anti-Hermitian part 4.77e-05",
+          "details": {
+            "anti_hermitian": 4.7722621603174507e-05,
+            "trace_residual": 5.926020641473535e-20,
+            "choi_min_eigenvalue": -1.1351974854937262e-15,
+            "issues": [
+              "Hamiltonian is not Hermitian, relative anti-Hermitian part 4.77e-05",
+              "Hamiltonian carries a declared non-Hermitian term 1.000e+06"
+            ]
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 0.702029748314799,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": 6.155888095770663e-06,
+            "qubit_expected": 6.155979619572098e-06,
+            "resonator_population": 5.586572111054992e-07,
+            "resonator_expected": 5.586572111112434e-07
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.0000022346300927e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 0.9999999999999961,
+            "min_eigenvalue": 2.0950131924073507e-26,
+            "top_qubit_population": 1.3732944986673235e-14,
+            "top_resonator_population": 5.569098508789948e-07,
+            "qubit_shift": -2.4995785064159393e-13,
+            "resonator_shift": -1.847680708740295e-14
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "pass",
+          "message": "readout is resolvable, Purcell safe and cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07
+          }
+        }
+      ]
+    },
+    "I8": {
+      "first_failure": "gate3",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 5.9260206440781e-20,
+            "choi_min_eigenvalue": -1.927509762821867e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "fail",
+          "message": "qubit_relax: up rate is zero, so the bath claims a temperature below absolute zero",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.1,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.0,
+                "expected_ratio": 0.09075229333813767
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 0.702029748314799,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": -1.8111446482476927e-18,
+            "qubit_expected": 0.10317416231331002,
+            "resonator_population": 5.586572111112451e-07,
+            "resonator_expected": 5.586572111112434e-07,
+            "issues": [
+              "qubit_relax: up rate is zero, so the bath claims a temperature below absolute zero",
+              "steady state qubit population -1.811145e-18 does not match the Boltzmann value 1.031742e-01 at 0.1 K"
+            ]
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.0000022346300927e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 1.0000000000000029,
+            "min_eigenvalue": -7.055827782545339e-26,
+            "top_qubit_population": 1.373115880880123e-14,
+            "top_resonator_population": 5.569053822057734e-07,
+            "qubit_shift": -2.499510743780159e-13,
+            "resonator_shift": -1.8479002385043996e-14
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "pass",
+          "message": "readout is resolvable, Purcell safe and cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07
+          }
+        }
+      ]
+    },
+    "I9": {
+      "first_failure": "gate3",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 5.926020644076567e-20,
+            "choi_min_eigenvalue": -1.5535604676241952e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "fail",
+          "message": "qubit_relax: up and down rates give ratio 2.000000e-01 but exp(-omega/kT) is 8.235979e-03, so the bath temperature 0.05 K is inconsistent",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.05,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 10000.0,
+                "expected_ratio": 0.008235978746131386
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 0.702029748314799,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": 0.243589743603802,
+            "qubit_expected": 0.008356914528899771,
+            "resonator_population": 5.586567053559148e-07,
+            "resonator_expected": 5.586572111112434e-07,
+            "issues": [
+              "qubit_relax: up and down rates give ratio 2.000000e-01 but exp(-omega/kT) is 8.235979e-03, so the bath temperature 0.05 K is inconsistent",
+              "steady state qubit population 2.435897e-01 does not match the Boltzmann value 8.356915e-03 at 0.05 K"
+            ]
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.0000022346300927e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 1.0000000000000016,
+            "min_eigenvalue": 1.7759677597027233e-20,
+            "top_qubit_population": 1.3592877024194242e-13,
+            "top_resonator_population": 6.977435884768261e-07,
+            "qubit_shift": -4.956261367029119e-13,
+            "resonator_shift": 8.489197036151886e-14
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "pass",
+          "message": "readout is resolvable, Purcell safe and cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07
+          }
+        }
+      ]
+    },
+    "I10": {
+      "first_failure": "gate4",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 1.896326606104992e-18,
+            "choi_min_eigenvalue": -1.7387185073381992e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 0.702029748314799,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": 6.155888095987409e-06,
+            "qubit_expected": 6.155979619572098e-06,
+            "resonator_population": 5.586572111138309e-07,
+            "resonator_expected": 5.586572111112434e-07
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "fail",
+          "message": "r_rwa is 4.000000e-01 but the declared window is [0.000000e+00, 4.995000e-02]",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.4,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": "r_rwa is 4.000000e-01 but the declared window is [0.000000e+00, 4.995000e-02]"
+              },
+              {
+                "name": "r_dispersive",
+                "value": 2.0000000000000004,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": "r_dispersive is 2.000000e+00 but the declared window is [0.000000e+00, 9.990000e-02]"
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.0000022346300927e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 0.9999999999999989,
+            "min_eigenvalue": 2.829795780037162e-26,
+            "top_qubit_population": 1.7194512564783873e-17,
+            "top_resonator_population": 2.0153569591794373e-08,
+            "qubit_shift": 3.6137337327120927e-12,
+            "resonator_shift": 9.793960169809514e-13
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "fail",
+          "message": "Purcell lifetime 1.989e-07 s is below five times T1 2.000e-05 s, so the readout loads the qubit",
+          "details": {
+            "chi": -12471886624.77753,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 1.9894367886486906e-07,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07,
+            "issues": [
+              "Purcell lifetime 1.989e-07 s is below five times T1 2.000e-05 s, so the readout loads the qubit"
+            ]
+          }
+        }
+      ]
+    },
+    "I11": {
+      "first_failure": "gate4",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 5.9260206440781e-20,
+            "choi_min_eigenvalue": -1.6786407220420898e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 0.702029748314799,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": 6.155888095987409e-06,
+            "qubit_expected": 6.155979619572098e-06,
+            "resonator_population": 5.586572111138309e-07,
+            "resonator_expected": 5.586572111112434e-07
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "fail",
+          "message": "r_transmon is 2.000000e-01 but the declared window is [0.000000e+00, 4.995000e-02]",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.2,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": "r_transmon is 2.000000e-01 but the declared window is [0.000000e+00, 4.995000e-02]"
+              },
+              {
+                "name": "r_markov",
+                "value": 4.0000022346300927e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 1.0000000000000036,
+            "min_eigenvalue": 2.1715340372681687e-26,
+            "top_qubit_population": 1.3732967398019698e-14,
+            "top_resonator_population": 5.569097171348852e-07,
+            "qubit_shift": -2.499580403769741e-13,
+            "resonator_shift": -1.847640495851124e-14
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "pass",
+          "message": "readout is resolvable, Purcell safe and cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07
+          }
+        }
+      ]
+    },
+    "I12": {
+      "first_failure": "gate4",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 1.896178585500542e-18,
+            "choi_min_eigenvalue": -1.292420051394295e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 3141592653.589793,
+                "gamma_up": 1755.0743707869979,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": 6.1558880957316115e-06,
+            "qubit_expected": 6.155979619572098e-06,
+            "resonator_population": 5.586572111112434e-07,
+            "resonator_expected": 5.586572111112434e-07
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "fail",
+          "message": "r_markov is 1.000001e-01 but the declared window is [0.000000e+00, 9.990000e-03]",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 0.10000005586575234,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": "r_markov is 1.000001e-01 but the declared window is [0.000000e+00, 9.990000e-03]"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 0.9999999999999976,
+            "min_eigenvalue": 2.423169118771402e-24,
+            "top_qubit_population": 1.3516178533927871e-14,
+            "top_resonator_population": 1.06465106330426e-06,
+            "qubit_shift": -2.0743507551847923e-12,
+            "resonator_shift": 1.3825204373025824e-12
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "fail",
+          "message": "dispersive shift 1.122e+07 rad/s is below two linewidths 6.283e+09, so the state is not resolvable",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 3141592653.589793,
+            "purcell_t1": 8.841941282883069e-08,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07,
+            "issues": [
+              "dispersive shift 1.122e+07 rad/s is below two linewidths 6.283e+09, so the state is not resolvable",
+              "Purcell lifetime 8.842e-08 s is below five times T1 2.000e-05 s, so the readout loads the qubit"
+            ]
+          }
+        }
+      ]
+    },
+    "I13": {
+      "first_failure": "gate5",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 4.540383143098462e-19,
+            "choi_min_eigenvalue": -1.0818078151643102e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 0.702029748314799,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": 6.155888095279415e-06,
+            "qubit_expected": 6.155979612043697e-06,
+            "resonator_population": 5.586572111109389e-07,
+            "resonator_expected": 5.586572111112434e-07
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.0000022346300927e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "fail",
+          "message": "qubit leakage into the top level 8.028e-02 exceeds 1.0e-05, so the truncation is too small",
+          "details": {
+            "trace": 0.999999999999996,
+            "min_eigenvalue": 1.327074547457658e-10,
+            "top_qubit_population": 0.0802837870176389,
+            "top_resonator_population": 0.0022448561557764568,
+            "qubit_shift": 0.010941718279953938,
+            "resonator_shift": -3.749215410647202e-05,
+            "issues": [
+              "qubit leakage into the top level 8.028e-02 exceeds 1.0e-05, so the truncation is too small",
+              "resonator leakage into the top level 2.245e-03 is too large",
+              "qubit population moves by 1.094e-02 when the truncation grows, so the level count has not converged"
+            ]
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "pass",
+          "message": "readout is resolvable, Purcell safe and cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07
+          }
+        }
+      ]
+    },
+    "I14": {
+      "first_failure": "gate5",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 4.3119881121817023e-19,
+            "choi_min_eigenvalue": -2.142961180904294e-16
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 0.702029748314799,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": 6.15581230698963e-06,
+            "qubit_expected": 6.1558123069896275e-06,
+            "resonator_population": 5.586572111112431e-07,
+            "resonator_expected": 5.586572111112434e-07
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.0000022346300927e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "fail",
+          "message": "qubit leakage into the top level 3.428e-01 exceeds 1.0e-05, so the truncation is too small",
+          "details": {
+            "trace": 0.9999999999999956,
+            "min_eigenvalue": 5.673425447901411e-10,
+            "top_qubit_population": 0.3428450701879482,
+            "top_resonator_population": 0.001257500036933843,
+            "qubit_shift": 0.011869833915475025,
+            "resonator_shift": -6.865020334433092e-05,
+            "issues": [
+              "qubit leakage into the top level 3.428e-01 exceeds 1.0e-05, so the truncation is too small",
+              "resonator leakage into the top level 1.258e-03 is too large",
+              "qubit population moves by 1.187e-02 when the truncation grows, so the level count has not converged"
+            ]
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "pass",
+          "message": "readout is resolvable, Purcell safe and cold",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 0.00022104853207207672,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07
+          }
+        }
+      ]
+    },
+    "I15": {
+      "first_failure": "gate6",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 5.926020636354472e-20,
+            "choi_min_eigenvalue": -1.914379936103326e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 37699111843.077515,
+                "temperature": 0.02,
+                "gamma_down": 12566370.614359172,
+                "gamma_up": 7.020297483147991,
+                "expected_ratio": 5.586575232092973e-07
+              }
+            ],
+            "qubit_population": 6.1558880956855126e-06,
+            "qubit_expected": 6.155979619572098e-06,
+            "resonator_population": 5.586572111114289e-07,
+            "resonator_expected": 5.586572111112434e-07
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.012,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.06000000000000002,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 0.0004000002234630093,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 0.9999999999999973,
+            "min_eigenvalue": 4.4767842616474897e-26,
+            "top_qubit_population": 1.3731734732768624e-14,
+            "top_resonator_population": 5.69335362411896e-07,
+            "qubit_shift": -2.749882840966805e-13,
+            "resonator_shift": 2.344595668329376e-15
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "fail",
+          "message": "dispersive shift 1.122e+07 rad/s is below two linewidths 2.513e+07, so the state is not resolvable",
+          "details": {
+            "chi": -11224697.962299779,
+            "kappa": 12566370.614359172,
+            "purcell_t1": 2.210485320720767e-05,
+            "t1": 2e-05,
+            "thermal_photons": 5.586578353077e-07,
+            "issues": [
+              "dispersive shift 1.122e+07 rad/s is below two linewidths 2.513e+07, so the state is not resolvable",
+              "Purcell lifetime 2.210e-05 s is below five times T1 2.000e-05 s, so the readout loads the qubit"
+            ]
+          }
+        }
+      ]
+    },
+    "I16": {
+      "first_failure": "gate6",
+      "results": [
+        {
+          "gate": "gate0",
+          "status": "pass",
+          "message": "all declarations present",
+          "details": {
+            "checks": [
+              {
+                "check": "name",
+                "ok": true,
+                "message": "model has a name"
+              },
+              {
+                "check": "levels",
+                "ok": true,
+                "message": "both subsystems keep at least two levels"
+              },
+              {
+                "check": "temperature",
+                "ok": true,
+                "message": "at least one bath and every bath above absolute zero"
+              },
+              {
+                "check": "bath_kind",
+                "ok": true,
+                "message": "at least one thermal bath drives the device"
+              },
+              {
+                "check": "frequencies",
+                "ok": true,
+                "message": "both mode frequencies are positive"
+              },
+              {
+                "check": "detuning",
+                "ok": true,
+                "message": "qubit and resonator frequencies are distinct"
+              },
+              {
+                "check": "drive",
+                "ok": true,
+                "message": "drive amplitude and frequency are finite"
+              },
+              {
+                "check": "transmon",
+                "ok": true,
+                "message": "EJ and EC are positive"
+              },
+              {
+                "check": "regime",
+                "ok": true,
+                "message": "regime has at least one declared ratio"
+              },
+              {
+                "check": "hamiltonian",
+                "ok": true,
+                "message": "the Hamiltonian has a non-zero term"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate1",
+          "status": "pass",
+          "message": "units and ranges are consistent",
+          "details": {
+            "issues": []
+          }
+        },
+        {
+          "gate": "gate2",
+          "status": "pass",
+          "message": "the generator is completely positive and trace preserving",
+          "details": {
+            "anti_hermitian": 0.0,
+            "trace_residual": 0.0,
+            "choi_min_eigenvalue": -1.626561907875296e-15
+          }
+        },
+        {
+          "gate": "gate3",
+          "status": "pass",
+          "message": "baths obey the quantum fluctuation dissipation relation",
+          "details": {
+            "baths": [
+              {
+                "name": "qubit_relax",
+                "mode": "q",
+                "omega": 31415926535.89793,
+                "temperature": 0.02,
+                "gamma_down": 49999.99999999999,
+                "gamma_up": 0.30779251006240277,
+                "expected_ratio": 6.155850201248056e-06
+              },
+              {
+                "name": "resonator_loss",
+                "mode": "r",
+                "omega": 25446900494.077324,
+                "temperature": 0.02,
+                "gamma_down": 1256637.0614359172,
+                "gamma_up": 75.60198158831446,
+                "expected_ratio": 6.016214538661354e-05
+              }
+            ],
+            "qubit_population": 6.155888096866931e-06,
+            "qubit_expected": 6.155979619572098e-06,
+            "resonator_population": 6.015852612061818e-05,
+            "resonator_expected": 6.015852612061883e-05
+          }
+        },
+        {
+          "gate": "gate4",
+          "status": "pass",
+          "message": "every declared approximation holds at the stated parameters",
+          "details": {
+            "ratios": [
+              {
+                "name": "r_rwa",
+                "value": 0.018,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_dispersive",
+                "value": 0.09473684210526316,
+                "low": 0.0,
+                "high": 0.1,
+                "problem": null
+              },
+              {
+                "name": "r_transmon",
+                "value": 0.015,
+                "low": 0.0,
+                "high": 0.05,
+                "problem": null
+              },
+              {
+                "name": "r_markov",
+                "value": 4.000240648581547e-05,
+                "low": 0.0,
+                "high": 0.01,
+                "problem": null
+              }
+            ]
+          }
+        },
+        {
+          "gate": "gate5",
+          "status": "pass",
+          "message": "truncation converged and the state stays physical",
+          "details": {
+            "trace": 0.9999999999999999,
+            "min_eigenvalue": 2.3974850416613627e-24,
+            "top_qubit_population": 1.5353592447296256e-14,
+            "top_resonator_population": 1.6219681052771722e-06,
+            "qubit_shift": 1.9164019600826504e-12,
+            "resonator_shift": 3.981275815886096e-12
+          }
+        },
+        {
+          "gate": "gate6",
+          "status": "fail",
+          "message": "Purcell lifetime 8.867e-05 s is below five times T1 2.000e-05 s, so the readout loads the qubit",
+          "details": {
+            "chi": -57028707.3891037,
+            "kappa": 1256637.0614359172,
+            "purcell_t1": 8.866502230891081e-05,
+            "t1": 2e-05,
+            "thermal_photons": 6.016576508812007e-05,
+            "issues": [
+              "Purcell lifetime 8.867e-05 s is below five times T1 2.000e-05 s, so the readout loads the qubit"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

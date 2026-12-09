@@ -1,0 +1,38 @@
+[
+  {
+    "case": "old two mode default",
+    "omega_mhz": 1052.5630759207247,
+    "declared_omega_mhz": 5000.0,
+    "omega_error": 0.789487384815855,
+    "alpha_mhz": -53.618203046028434,
+    "declared_alpha_mhz": -330.0,
+    "alpha_error": 0.8375205968302168,
+    "charge_dispersion_mhz": 0.0001260002531876291,
+    "ej_over_ec": 66.66666666666667,
+    "ok": false
+  },
+  {
+    "case": "graph design, 320 MHz",
+    "omega_mhz": 4983.089270382574,
+    "declared_omega_mhz": 5000.0,
+    "omega_error": 0.0033821459234852137,
+    "alpha_mhz": -319.9973019933202,
+    "declared_alpha_mhz": -320.0,
+    "alpha_error": 8.431270874361645e-06,
+    "charge_dispersion_mhz": 0.023448355738553233,
+    "ej_over_ec": 45.67523930342521,
+    "ok": true
+  },
+  {
+    "case": "graph design, 300 MHz",
+    "omega_mhz": 4182.887812972801,
+    "declared_omega_mhz": 4200.0,
+    "omega_error": 0.004074330244571281,
+    "alpha_mhz": -300.00814822341476,
+    "declared_alpha_mhz": -300.0,
+    "alpha_error": 2.7160744715937363e-05,
+    "charge_dispersion_mhz": 0.08124404384574402,
+    "ej_over_ec": 38.534320491906136,
+    "ok": true
+  }
+]

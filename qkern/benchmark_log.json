@@ -1,0 +1,54 @@
+{
+  "returns_plus_rate": true,
+  "gate_verdict": "pass",
+  "chi_numeric_mhz": -1.7665692204735346,
+  "chi_formula_mhz": -1.786466165413535,
+  "chi_relative_error": 0.011137599650757793,
+  "t1_measured_s": 2.0000123116761067e-05,
+  "t1_declared_s": 2e-05,
+  "t1_relative_error": 6.1558380532836e-06,
+  "qubit_population_probe": 6.155888095987409e-06,
+  "qubit_population_ladder": 6.155979619572098e-06,
+  "qubit_population_coupled": 5.6678875776445266e-06,
+  "resonator_population_probe": 5.586572111138309e-07,
+  "resonator_population_truncated": 5.586572111112434e-07,
+  "choi_min_eigenvalue": -1.7934334160604926e-12,
+  "steady_state_trace": 1.0000000000000002,
+  "gates": [
+    {
+      "gate": "gate0",
+      "status": "pass",
+      "message": "all declarations present"
+    },
+    {
+      "gate": "gate1",
+      "status": "pass",
+      "message": "units and ranges are consistent"
+    },
+    {
+      "gate": "gate2",
+      "status": "pass",
+      "message": "the generator is completely positive and trace preserving"
+    },
+    {
+      "gate": "gate3",
+      "status": "pass",
+      "message": "baths obey the quantum fluctuation dissipation relation"
+    },
+    {
+      "gate": "gate4",
+      "status": "pass",
+      "message": "every declared approximation holds at the stated parameters"
+    },
+    {
+      "gate": "gate5",
+      "status": "pass",
+      "message": "truncation converged and the state stays physical"
+    },
+    {
+      "gate": "gate6",
+      "status": "pass",
+      "message": "readout is resolvable, Purcell safe and cold"
+    }
+  ]
+}
