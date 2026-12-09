@@ -10,9 +10,6 @@ The model is a driven transmon, taken as a weakly anharmonic ladder, coupled to
 one readout mode and damped by Markov baths. Energies are angular frequencies
 with hbar set to one.
 
-DeepSeek V4.1 Flash wrote the kernel, ran every case and wrote this file. Every
-number below comes from a command in the repo.
-
 The keeper has seven gates.
 
 | gate | question |
@@ -198,7 +195,7 @@ large coupling, and gate4 stops that. At 1.15 GHz of detuning the bound is
 The line cannot grow without the Purcell floor. It is pinned by the floor of
 this qubit, not by the tuning.
 
-So the honest reading. The kernel gave no idea that was not already in hand. It
+The kernel gave no idea that was not already in hand. It
 gave the arithmetic on demand, and it caught the Purcell failure that the first
 answer hid. The design is better than that first answer, and the reason it
 is better is a gate message with a number in it. This is one transcript by a
@@ -273,8 +270,7 @@ minus EJ times the cosine, in a charge basis. 61 charge states, converged at
 The first row is a defect in this repo. The old template declares a 5 GHz
 qubit with 330 MHz of anharmonicity, and it also declares EJ and EC that give
 a 1.05 GHz qubit with 54 MHz of anharmonicity. The seven gates never compared
-these numbers, so the pair was decoration. This is what a charge basis check is
-for, and DeepSeek V4.1 Flash would not ship the upgrade without it.
+these numbers, so the pair was decoration. 
 
 The new design sets EC from the anharmonicity and EJ from the frequency, and
 the charge basis confirms both. The charge dispersion is 23 kHz, so the qubit
