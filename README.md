@@ -4,7 +4,8 @@ A gate keeper for open quantum device models.
 
 You give it a small circuit QED model. It gives you a verdict, and if the
 verdict is "no" it names the law you broke. It does not optimise and it cannot
-be talked out of a failure. It is the quantum cousin of portkern.
+be talked out of a failure. It is the quantum cousin of
+[portkern](https://github.com/AllUsersAreTaken/portkern).
 
 The model is a driven transmon, taken as a weakly anharmonic ladder, coupled to
 one readout mode and damped by Markov baths. Energies are angular frequencies

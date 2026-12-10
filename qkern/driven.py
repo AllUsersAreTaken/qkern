@@ -1,11 +1,4 @@
-"""A parametrically driven graph.  The coupling exists only while the drive runs.
-
-The master equation is integrated in the frame that rotates with the two mode
-frequencies.  In the lab frame the state carries phases at 5 GHz, and a
-coherence of order 1e-12 drowns in the 1e10 static terms.  The frame change
-leaves every jump operator unchanged, because a global phase cancels inside a
-dissipator.
-"""
+"""A parametrically driven graph.  The coupling exists only while the drive runs."""
 from __future__ import annotations
 
 import cmath

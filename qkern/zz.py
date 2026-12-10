@@ -1,12 +1,4 @@
-"""A two qubit coupler with a signed edge, and the ZZ it leaves behind.
-
-The static ZZ is read from the exact spectrum of the three mode graph.  The
-coupler and the second level of each qubit are eliminated with a self consistent
-Schur complement, so both the exchange and the ZZ come out of one object.
-
-Nothing here optimises.  A grid of devices is enumerated, and every one of them
-is judged by the same numbers.
-"""
+"""A two qubit coupler with a signed edge, and the ZZ it leaves behind."""
 from __future__ import annotations
 
 import json

@@ -1,4 +1,4 @@
-"""Twenty-one valid and invalid cases for the qkern gates."""
+"""Twenty-three valid and invalid cases for the qkern gates."""
 from __future__ import annotations
 
 from dataclasses import dataclass, replace
