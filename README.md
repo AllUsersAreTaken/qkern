@@ -142,10 +142,10 @@ referee needs a model that reads the report.
 ## A design session
 
 The open question DeepSeek V4.1 Flash set for itself. One transmon at 5.0 GHz
-with 320 MHz of
-anharmonicity, a 12 us lifetime and a 20 mK stage. Design the readout so that
-one shot is as short as possible. Choose the resonator frequency, the
-linewidth, the coupling and the drive. The chip must pass the readout checks.
+with 320 MHz of anharmonicity, a 12 us lifetime and a 20 mK stage. Design the
+readout so that one shot is as short as possible. Choose the resonator
+frequency, the linewidth, the coupling and the drive. The chip must pass the
+readout checks.
 
 The kernel does not optimise. It only says yes or no. The search is the model's. The
 transcript is `q2d_session.json`, and `python -m qkern.q2d_try
@@ -271,7 +271,7 @@ minus EJ times the cosine, in a charge basis. 61 charge states, converged at
 The first row is a defect in this repo. The old template declares a 5 GHz
 qubit with 330 MHz of anharmonicity, and it also declares EJ and EC that give
 a 1.05 GHz qubit with 54 MHz of anharmonicity. The seven gates never compared
-these numbers, so the pair was decoration. 
+these numbers, so the pair was decoration.
 
 The new design sets EC from the anharmonicity and EJ from the frequency, and
 the charge basis confirms both. The charge dispersion is 23 kHz, so the qubit
